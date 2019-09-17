@@ -2,6 +2,18 @@
 
 The Ada Library Repository, a package manager for the Ada language.
 
+This wiki is currently tailored to project developers or contributors.
+
+# Index format
+
+https://github.com/alire-project/alire/blob/master/doc/catalog-format-spec.rst
+
+## In other related projects
+
+- Arduino Library Manager: https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification
+- Rust's Cargo: https://doc.rust-lang.org/cargo/reference/manifest.html
+- OCaml's opam: https://opam.ocaml.org/doc/Packaging.html
+
 # Glossary
 
 Current meaning of terms that appear in the documentation and codebase.
