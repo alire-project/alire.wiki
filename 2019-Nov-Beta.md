@@ -48,6 +48,12 @@ from the team. Suggested ways to submit feedback are:
 repository](https://github.com/alire-project/alire/issues). Please ensure
 that you are using the latest version from master before opening an issue.
 
+If your problem is not evident, you can help us by including a full log (passing `-vv -d` to `alr`) and the output of:
+
+1. `git show` (ran in the alire source folder from which you compile `alr`).
+1. `alr index --list`
+1. `alr version`
+
 ## Use cases
 
 The following use cases were envisioned during the creation or alire. You can
