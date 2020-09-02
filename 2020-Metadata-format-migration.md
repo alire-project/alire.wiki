@@ -3,7 +3,7 @@ Overview
 
 Metadata storage has been simplified with the objective of making some processes simpler and provide better workflows for users of Alire.
 
-A rationale for the changes can be found at https://github.com/alire-project/alire/blob/1bc699922d1fa83e64d5cd36f2870a9ed7fd6a25/doc/AEPs/aep-0001.md
+A rationale for the changes can be found at https://github.com/alire-project/alire/blob/1bc699922d1fa83e64d5cd36f2870a9ed7fd6a25/doc/AEPs/aep-0002.md
 
 In short, now you are expected to keep the manifest file (`alire.toml`) and companion lock file (`alire.lock`) at the root of your project under version control. The manifest is to be updated as needed to reflect your project needs (dependencies, project files, etc.) and will need only minimal modifications for publishing (adding the `origin` table describing how to obtain the sources).
 
