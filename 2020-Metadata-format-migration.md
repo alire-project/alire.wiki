@@ -16,6 +16,7 @@ Summary of changes
    - The `origin` related fields cannot longer appear in a workspace manifest.
    - The `origin` related fields are now under an `[origin]` table in the index manifest.
    - New `name` and `version` fields are mandatory at the top level. Its type is `string` and its contents the crate name and semantic version, respectively.
+   - Dependencies are no longer inside a table, but inside one or more `[[depends-on]]` array entries.
 - The `./alire/config` file is renamed to `./alire/config.toml`
 
 How to migrate an old manifest to the new format
@@ -26,6 +27,7 @@ If your project is simple you may find easier to just reinitialize the workspace
 1. Edit `./alire.toml`:
    1. Add a `name = "<crate name>"` field at the top (using your actual crate name).
    1. Add a `version = "x.x.x"` field at the top (use an actual numeric version).
+   1. Replace any `[depends-on]` table with a `[[depends-on]]` array of tables entry.
    1. Remove the `[general]` line.
    1. Remove any `['x.x.x']` line (your file will contain an actual version, possibly `0.0.0`).
    1. Remove any `general` and `'x.x.x'` prefixes from the rest of fields/tables, if any.
