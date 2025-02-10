@@ -1,6 +1,6 @@
 # Google Summer of code
 
-NOTE: at this time the Alire Project has not applied to be a mentor in GSoC. If you are interested in participating as a contributor in a future edition, please reach to us so we can work jointly on maximizing the changes of success.
+**NOTE**: at this time the Alire Project has not applied to be a mentor in GSoC. If you are interested in participating as a contributor in a future edition, please reach to us so we can work jointly on maximizing the changes of success.
 
 ## Ideas for GSoC participation
 
